@@ -1,2 +1,0 @@
-#!/bin/sh
-LD_LIBRARY_PATH=/usr/local/lib/gemBS/lib:$LD_LIBRARY_PATH /usr/local/lib/gemBS/bin/gemBS $@

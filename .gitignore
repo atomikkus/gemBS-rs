@@ -1,4 +1,6 @@
 .project
+.claude/
+/gemBS
 *~
 target
 rust/bin
